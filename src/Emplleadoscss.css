@@ -1,0 +1,14 @@
+.form-control {
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0;
+    box-sizing: border-box;
+}
+
+.tabla {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: blueviolet;
+    
+
+}
